@@ -1,0 +1,6 @@
+{
+  "name": "{{productName}}",
+  "description": "Gatling test product",
+  "price": 10.50,
+  "stockQuantity": 1000
+}
